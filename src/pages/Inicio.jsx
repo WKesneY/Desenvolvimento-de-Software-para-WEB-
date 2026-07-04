@@ -2,9 +2,17 @@ import React from 'react';
 
 export default function Inicio() {
   return (
-    <div>
-      <h1>Sistema Mineradora ⛏️</h1>
-      <p>Selecione uma opção no menu para gerenciar os dados do sistema.</p>
-    </div>
+    <main className="home-page">
+      <section className="home-hero">
+        <div className="hero-copy">
+          <span className="eyebrow">Sistema de Mineradora Kesney</span>
+          <h1>Construímos seus projetos com força e confiança</h1>
+          <p>
+            Visualize equipes, serviços e processos em um painel moderno feito
+            para operações com foco em resultados e segurança.
+          </p>
+        </div>
+      </section>
+    </main>
   );
 }
