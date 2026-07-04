@@ -5,7 +5,7 @@ export default function Inicio() {
     <main className="home-page">
       <section className="home-hero">
         <div className="hero-copy">
-          <span className="eyebrow">Sistema de Mineradora Kesney</span>
+          <span className="eyebrow">Sistema de Mineradora Kesney Teste</span>
           <h1>Construímos seus projetos com força e confiança</h1>
           <p>
             Visualize equipes, serviços e processos em um painel moderno feito
